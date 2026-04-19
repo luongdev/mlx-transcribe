@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated artifacts
+Translator.app/
+dist/
+build/
+
+# Model / runtime caches (we rely on ~/.cache/huggingface, but be safe)
+models/
+*.mlx
+*.safetensors
+*.gguf
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Env / secrets
+.env
+.env.local
+*.pem
+
+# Logs
+*.log

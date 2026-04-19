@@ -1,0 +1,12 @@
+# Core MLX stack (Apple Silicon only)
+mlx>=0.18.0
+mlx-lm>=0.19.0
+mlx-whisper>=0.4.0
+
+# Audio capture & VAD
+sounddevice>=0.4.7
+numpy>=1.26.0
+webrtcvad>=2.0.10
+
+# Model download helper (pulled in transitively, pinned for clarity)
+huggingface-hub>=0.24.0
